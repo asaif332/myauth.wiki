@@ -8,18 +8,18 @@ Welcome to the myauth wiki!
 
 2. Autoload the package and library in autoload.php 
 
-&bnsp;&bnsp;&bnsp; * $autoload['packages'] = array(APPPATH.'third_party/myauth'); <br>
-&bnsp;&bnsp;&bnsp; * $autoload['libraries'] = array('myauth' , 'form_validation' , 'session'); <br>
-&bnsp;&bnsp;&bnsp; * $autoload['helper'] = array('url' , 'form'); <br>
+    * $autoload['packages'] = array(APPPATH.'third_party/myauth'); <br>
+    * $autoload['libraries'] = array('myauth' , 'form_validation' , 'session'); <br>
+    * $autoload['helper'] = array('url' , 'form'); <br>
 
 3. Copy the Auth.php controller from myauth controllers folder and copy it to your application controllers folder.
 
 4. Import the myauth.sql to your mysql database.
 
-Note - For using the reset pasword functionality, please make sure you have correctly configured the email settings.
+  Note - For using the reset pasword functionality, please make sure you have correctly configured the email settings.
 
-You can do so by adding email.php in application/config folder.
-
+  You can do so by adding email.php in application/config folder.
+ 
    
     
  
